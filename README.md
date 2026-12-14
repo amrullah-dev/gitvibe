@@ -19,9 +19,7 @@ Masukkan username GitHub → dapatkan persona developer, skor vibe, dan roasting
 
 | Home | Kartu Persona |
 | --- | --- |
-| ![Home](docs/screenshot-home.png) | ![Result](docs/screenshot-card.png) |
-
-> _Placeholder — ganti dengan screenshot kamu sendiri di folder `docs/`._
+| ![Halaman utama GitVibe](docs/screenshot-home.png) | ![Kartu persona GitVibe](docs/screenshot-card.png) |
 
 ## ✨ Fitur
 
